@@ -1,0 +1,189 @@
+:root {
+    --sand: #fff7ec;
+    --peach: #ffb997;
+    --sun: #ffcf56;
+    --mint: #7ddac7;
+    --sky: #a3d5ff;
+    --ink: #2f2a44;
+    --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: "DM Sans", "Segoe UI", sans-serif;
+    background: var(--sand);
+    color: var(--ink);
+}
+
+h1, h2, h3, h4 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: var(--ink);
+}
+
+.nav-glass {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(47, 42, 68, 0.08);
+    margin-bottom: 0;
+}
+
+.navbar-brand .brand-dot {
+    width: 12px;
+    height: 12px;
+    background: linear-gradient(135deg, var(--sun), var(--peach));
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.navbar .nav-link {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #f15c5c;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff884d, #ffcf56);
+    border: none;
+    color: #2f2a44;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(241, 92, 92, 0.3);
+}
+
+.btn-primary:hover {
+    filter: brightness(0.95);
+}
+
+.btn-outline-dark {
+    border-color: var(--ink);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.gradient-ribbon {
+    height: 8px;
+    background: linear-gradient(90deg, var(--peach), var(--sun), var(--mint), var(--sky));
+}
+
+.bg-soft {
+    background: radial-gradient(circle at 20% 20%, rgba(255, 207, 86, 0.2), transparent 30%),
+                radial-gradient(circle at 80% 10%, rgba(163, 213, 255, 0.25), transparent 30%),
+                radial-gradient(circle at 70% 70%, rgba(125, 218, 199, 0.2), transparent 35%),
+                var(--sand);
+}
+
+.card-soft {
+    background: var(--card);
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(47, 42, 68, 0.08);
+    padding: 1.5rem;
+}
+
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 140, 99, 0.15);
+    color: #c5502d;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.page-auth {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    align-items: center;
+}
+
+.auth-illustration {
+    position: relative;
+    padding: 1rem;
+}
+
+.blob {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 207, 86, 0.5), transparent 45%),
+                radial-gradient(circle at 70% 20%, rgba(255, 185, 151, 0.45), transparent 45%),
+                radial-gradient(circle at 50% 70%, rgba(125, 218, 199, 0.4), transparent 50%);
+    filter: blur(10px);
+    z-index: 0;
+}
+
+.auth-illustration .card-soft {
+    position: relative;
+    z-index: 1;
+}
+
+.auth-illustration .doodle {
+    width: 140px;
+    height: 140px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, var(--sky), var(--mint));
+    display: grid;
+    place-items: center;
+    color: var(--ink);
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    box-shadow: 0 12px 24px rgba(163, 213, 255, 0.4);
+}
+
+.form-card {
+    background: var(--card);
+    border: none;
+    border-radius: 18px;
+    padding: 1.75rem;
+    box-shadow: 0 16px 36px rgba(47, 42, 68, 0.08);
+}
+
+.form-card label {
+    font-weight: 600;
+    color: #4b4a5e;
+}
+
+.form-control {
+    border-radius: 12px;
+    border: 1px solid #e5e3ef;
+    padding: 0.7rem 0.85rem;
+}
+
+.form-control:focus {
+    border-color: #ffb997;
+    box-shadow: 0 0 0 0.2rem rgba(255, 185, 151, 0.35);
+}
+
+.form-text {
+    color: #6d6985;
+}
+
+.list-hints {
+    background: rgba(163, 213, 255, 0.18);
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    color: #3a3950;
+}
+
+.table {
+    background: var(--card);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: rgba(255, 185, 151, 0.25);
+}
+
+.alert-secondary {
+    background: rgba(255, 185, 151, 0.2);
+    border: none;
+    color: #9a4f2c;
+}

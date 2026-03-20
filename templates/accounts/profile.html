@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Profile{% endblock %}
+{% block content %}
+<div class="form-card">
+    <span class="pill mb-2">Your details</span>
+    <h3 class="mb-3">Profile</h3>
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">Username</label>
+            <div class="form-control bg-light">{{ user.username }}</div>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <div class="form-control bg-light">{{ user.email }}</div>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Enrollment</label>
+            <div class="form-control bg-light">{{ profile.enrollment|default:"-" }}</div>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Phone</label>
+            <div class="form-control bg-light">{{ profile.phone|default:"-" }}</div>
+        </div>
+    </div>
+</div>
+{% endblock %}

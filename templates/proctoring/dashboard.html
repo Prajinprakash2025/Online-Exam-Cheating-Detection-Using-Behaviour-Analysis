@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Proctor Dashboard{% endblock %}
+{% block content %}
+<h2>Proctoring Sessions</h2>
+<table class="table table-bordered">
+    <thead>
+    <tr><th>Exam</th><th>Student</th><th>Status</th><th>Events</th><th>Started</th></tr>
+    </thead>
+    <tbody>
+    {% for session in sessions %}
+        <tr class="{% if session.status == 'flagged' %}table-danger{% endif %}">
+            <td>{{ session.exam.title }}</td>
+            <td>{{ session.student.username }}</td>
+            <td>{{ session.get_status_display }}</td>
+            <td>{{ session.flagged_events }} / {{ session.event_count }}</td>
+            <td>{{ session.started_at }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="5">No sessions recorded.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

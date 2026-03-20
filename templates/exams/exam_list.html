@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Exams{% endblock %}
+{% block content %}
+<div class="d-flex align-items-center justify-content-between mb-3">
+    <div>
+        <span class="pill">Upcoming & active</span>
+        <h2 class="mt-2">Available Exams</h2>
+    </div>
+</div>
+<table class="table align-middle">
+    <thead>
+        <tr><th>Title</th><th>Start</th><th>End</th><th></th></tr>
+    </thead>
+    <tbody>
+    {% for exam in exams %}
+        <tr>
+            <td class="fw-semibold">{{ exam.title }}</td>
+            <td>{{ exam.start_time|date:"M d, Y H:i" }}</td>
+            <td>{{ exam.end_time|date:"M d, Y H:i" }}</td>
+            <td class="text-end"><a class="btn btn-primary btn-sm" href="{% url 'exam_detail' exam.pk %}">Open</a></td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="4" class="text-center py-4">No exams created.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
